@@ -37,7 +37,6 @@ modules:
       cleanup: false
       copr:
       - atim/starship
-      - alternateved/eza
       - monkeygold/nautilus-open-any-terminal
     install:
       packages:
